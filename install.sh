@@ -29,7 +29,7 @@ gnome-terminal is not supported in this Ubuntu release and will be installed.
 
 EOF
 
-  read -e -p "Continue? [y/n] " confirm
+  read -e -p "Continue? [y/n] " confirm  </dev/tty
   [[ "$confirm" == [Yy]* ]] && echo || exit 0
 
   sudo apt install -y gnome-terminal
