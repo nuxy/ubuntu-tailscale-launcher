@@ -18,13 +18,13 @@ Another (unofficial) Ubuntu [Tailscale](https://tailscale.com) VPN launcher.
 
 Install the package using a remote [bash](https://www.gnu.org/software/bash) script.
 
-    $ curl -fsSL https://raw.githubusercontent.com/nuxy/ubuntu-tailscale-launcher/refs/heads/master/install.sh | sh
+    $ curl -fsSL https://raw.githubusercontent.com/nuxy/ubuntu-tailscale-launcher/refs/heads/master/install.sh | bash
 
 ### Local script
 
 Install the package using the provided [bash](https://www.gnu.org/software/bash) script.
 
-    $ ./update.sh
+    $ ./install.sh
 
 ## Permissions
 
